@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+# tqdm
+langchain-text-splitters
+sentence-transformers #avilable in hugging-face
+faiss-cpu
+chromadb
+langchain-groq
+python-dotenv
+streamlit

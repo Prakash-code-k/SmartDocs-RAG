@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+.venv/
+__pycache__/
+*.pyc
+
+faiss_store/
+faiss_store_uploaded/
+uploaded_data/
+
+.streamlit/secrets.toml
+.DS_Store
+
+data/vector_store/
+faiss_store/
+faiss_store_uploaded/
+uploaded_data/
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
